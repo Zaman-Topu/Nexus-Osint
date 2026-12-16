@@ -2,12 +2,19 @@
 NexusOSINT Terminal User Interface & Styling Module
 """
 
+import sys
 from typing import Any, Dict, List, Optional
+
 from rich.console import Console
 from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 from rich import box
+
+if sys.platform == "win32" and (getattr(sys.stdout, "encoding", "") or "").lower() not in ("utf-8", "utf8"):
+    reconfigure_stdout = getattr(sys.stdout, "reconfigure", None)
+    if reconfigure_stdout is not None:
+        reconfigure_stdout(errors="replace")
 
 console = Console()
 
