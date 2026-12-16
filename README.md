@@ -4,9 +4,11 @@
 
 **A Python command-line toolkit for collecting and organizing public-source intelligence.**
 
-[![Version](https://img.shields.io/badge/version-2.0.0-2563eb)](https://github.com/Zaman-Topu/Nexus-Osint)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-16a34a)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/github/license/Zaman-Topu/Nexus-Osint?style=flat-square&logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/Zaman-Topu/Nexus-Osint?style=flat-square&logo=github&logoColor=white)](https://github.com/Zaman-Topu/Nexus-Osint/stargazers)
+[![Latest commit](https://img.shields.io/github/last-commit/Zaman-Topu/Nexus-Osint?style=flat-square&logo=git&logoColor=white)](https://github.com/Zaman-Topu/Nexus-Osint/commits/main)
+[![Open issues](https://img.shields.io/github/issues/Zaman-Topu/Nexus-Osint?style=flat-square&logo=github&logoColor=white)](https://github.com/Zaman-Topu/Nexus-Osint/issues)
 
 </div>
 
